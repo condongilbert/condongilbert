@@ -16,21 +16,12 @@ Hello! I’m Gilbert, a passionate problem-solver with a knack for creativity an
 - ⚙️ **Automation for Optimized Workflows**
 - 🤝 **Open-Source Contributions and Collaborative Projects**
 
-### 📂 Current Projects
-- **RedditSentiment**: A sentiment analysis tool for social media insights
-- **UR5 Robotics**: Experimenting with robotics simulations for process automation
-- **Good Morning Image Generator**: Creating AI-powered image generation tools
-
 ### 🎯 Future Goals
 - **Build applications** that intersect machine learning with robotics
 - **Develop tools** that assist with workflow automation in tech industries
 - **Contribute** to open-source projects that push boundaries in tech
 
-Whether I’m programming, learning new tech, or exploring robotics, I’m always eager to discover, create, and collaborate. If you share similar interests or have ideas to discuss, feel free to reach out!
-
 ---
-
-## Some of my Preferred Tech (No Order of Importance)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=ffffff)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=ffffff)
@@ -54,11 +45,6 @@ Whether I’m programming, learning new tech, or exploring robotics, I’m alway
 
 ## Most Used Languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=condongilbert&layout=compact)
-
-## Currently Learning 📖
-- Advanced Machine Learning Techniques
-- Robotics Process Automation
-- Kubernetes & Docker Orchestration
 
 ## 💬 Get in Touch
 
