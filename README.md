@@ -1,4 +1,4 @@
-# Hello, I'm Gilbert.
+# A Work in Progress. RSI
 <p align="center">
   <img src="./the_cosmic_web_2016_2_c_barabasilab.png" width="80%" alt="The Cosmic Web">
 </p>
@@ -45,7 +45,8 @@ I enjoy building things, experimenting with ideas, and pursuing questions simply
 
 Always open to interesting conversations, unconventional ideas, and collaborative projects.
 
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:condongilbert@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gilbert-condon)
+**Email:** condongilbert@gmail.com
+
+**LinkedIn:** [linkedin.com/in/gilbert-condon](https://linkedin.com/in/gilbert-condon)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=condongilbert&style=flat-square&color=grey&label=Profile+Views)
