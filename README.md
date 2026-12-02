@@ -41,9 +41,10 @@ Hello, I’m Gilbert! I'm interested in computation, complex systems, and the oc
 
 ## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=condongilbert&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=condongilbert&show_icons=true&theme=transparent&hide_border=true)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=condongilbert&layout=compact&theme=transparent&hide_border=true)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=condongilbert&layout=compact&theme=transparent&hide_border=true)
+
 
 ---
 
