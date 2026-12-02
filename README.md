@@ -4,11 +4,15 @@
 
 ## 🚀 About Me
 ![Profile Views](https://komarev.com/ghpvc/?username=condongilbert&style=flat-square)
+# Hello, I'm Gilbert.
 
-I'm interested in computation, complex systems, and the occasional rabbit hole. I'm fascinated by how simple rules give rise to complexity, how knowledge is organized, and how much remains to be understood. I enjoy building things, experimenting with ideas, and pursuing questions simply because they're interesting. Not every project needs a practical purpose. Sometimes understanding something better is reason enough.
+![Lorenz Attractor](./images/lorenz-attractor.gif)
 
-- ** What Drives Me**: I’m constantly inspired by the idea of merging creativity with technology to create smarter, more efficient solutions.
-- ** What I Do**: With skills in programming and system engineering, I build, test, and optimize systems that solve real-world problems.
+## About Me
+
+I'm interested in computation, complex systems, and the occasional rabbit hole. I'm fascinated by how simple rules give rise to complexity, how knowledge is organized, and how much remains to be understood.
+
+I enjoy building things, experimenting with ideas, and pursuing questions simply because they're interesting. Not every project needs a practical purpose. Sometimes understanding something better is reason enough.
 
 ## Areas of Exploration
 
@@ -39,7 +43,6 @@ I'm interested in computation, complex systems, and the occasional rabbit hole. 
 
 [![Frameworks](https://skillicons.dev/icons?i=nodejs,dotnet,react,vue,angular,postgres,mongodb)](https://skillicons.dev)
 
-
 ---
 
 ## Connect
@@ -49,4 +52,5 @@ Always open to interesting conversations, unconventional ideas, and collaborativ
 [![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:condongilbert@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gilbert-condon)
 
+![Profile Views](https://komarev.com/ghpvc/?username=condongilbert&style=flat-square&color=grey&label=Profile+Views)
 
