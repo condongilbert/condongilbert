@@ -1,11 +1,5 @@
 # Hello, I'm Gilbert.
 
-![Terminal GIF](https://miro.medium.com/v2/resize:fit:640/format:webp/0*KB_3YZVk5clUiUDO.gif)
-
-## 🚀 About Me
-![Profile Views](https://komarev.com/ghpvc/?username=condongilbert&style=flat-square)
-# Hello, I'm Gilbert.
-
 ![Lorenz Attractor](./images/lorenz-attractor.gif)
 
 ## About Me
@@ -53,4 +47,3 @@ Always open to interesting conversations, unconventional ideas, and collaborativ
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gilbert-condon)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=condongilbert&style=flat-square&color=grey&label=Profile+Views)
-
