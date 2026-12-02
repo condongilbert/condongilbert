@@ -1,7 +1,8 @@
 # Hello, I'm Gilbert.
-![Lorenz Attractor](https://upload.wikimedia.org/wikipedia/commons/1/1e/Lorenz_attractor_in_Julia.gif)
+<p align="center">
+  <img src="./the_cosmic_web_2016_2_c_barabasilab.png" width="100%" alt="The Cosmic Web">
+</p>
 
-*Animation by [Fincho64](https://commons.wikimedia.org/wiki/File:Lorenz_attractor_in_Julia.gif), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## About Me
 
