@@ -45,6 +45,11 @@ Hello, I’m Gilbert! I'm interested in computation, complex systems, and the oc
 
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=condongilbert&layout=compact&theme=transparent&hide_border=true)
 
+### Contribution History
+
+![GitHub Contributions](https://ghchart.rshah.org/39d353/condongilbert)
+
+
 
 ---
 
