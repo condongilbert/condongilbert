@@ -1,6 +1,6 @@
 # Hello, I'm Gilbert.
 <p align="center">
-  <img src="./the_cosmic_web_2016_2_c_barabasilab.png" width="100%" alt="The Cosmic Web">
+  <img src="./the_cosmic_web_2016_2_c_barabasilab.png" width="80%" alt="The Cosmic Web">
 </p>
 
 
