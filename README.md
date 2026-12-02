@@ -5,7 +5,9 @@
 ## 🚀 About Me
 ![Profile Views](https://komarev.com/ghpvc/?username=condongilbert&style=flat-square)
 
-Hello! I’m Gilbert, a passionate problem-solver with a knack for creativity and technology. I’m driven by the desire to innovate and make an impact through tech. Here’s a bit more about me:
+Hello, I’m Gilbert! I'm interested in computation, complex systems, and the occasional rabbit hole. I'm fascinated by how simple rules give rise to complexity, how knowledge is organized, and how much remains to be understood. I enjoy building things, experimenting with ideas, and pursuing questions simply because they're interesting. Not every project needs a practical purpose. Sometimes understanding something better is reason enough.
+
+![Terminal GIF](https://miro.medium.com/v2/resize:fit:640/format:webp/0*KB_3YZVk5clUiUDO.gif)
 
 - **🌟 What Drives Me**: I’m constantly inspired by the idea of merging creativity with technology to create smarter, more efficient solutions.
 - **🛠 What I Do**: With skills in programming and system engineering, I build, test, and optimize systems that solve real-world problems.
