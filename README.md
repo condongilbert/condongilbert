@@ -39,17 +39,6 @@ Hello, I’m Gilbert! I'm interested in computation, complex systems, and the oc
 
 [![Frameworks](https://skillicons.dev/icons?i=nodejs,dotnet,react,vue,angular,postgres,mongodb)](https://skillicons.dev)
 
-## GitHub Activity
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=condongilbert&show_icons=true&theme=transparent&hide_border=true)
-
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=condongilbert&layout=compact&theme=transparent&hide_border=true)
-
-### Contribution History
-
-![GitHub Contributions](https://ghchart.rshah.org/39d353/condongilbert)
-
-
 
 ---
 
