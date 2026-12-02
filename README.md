@@ -12,17 +12,12 @@ I enjoy building things, experimenting with ideas, and pursuing questions simply
 ## Areas of Exploration
 
 - Computation, algorithms, and emergent behavior
-- Artificial intelligence and the nature of intelligence
-- Distributed systems and software architecture
+- Artificial intelligence, local language models, and cognition
+- Distributed systems, software architecture, and performance
 - Robotics, automation, and autonomous systems
+- Computational experiments and generative systems
 - Mathematics, philosophy, and the limits of knowledge
 
-## Currently Exploring
-
-- Local language models and applied AI
-- System behavior, performance, and optimization
-- Computational experiments and simulations
-- Software tools that simplify complex problems
 
 ## Tools & Technologies
 
