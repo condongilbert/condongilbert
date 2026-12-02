@@ -1,4 +1,3 @@
-# A Work in Progress. (RSI)
 <p align="center">
   <img src="./the_cosmic_web_2016_2_c_barabasilab.png" width="60%" alt="The Cosmic Web">
 </p>
